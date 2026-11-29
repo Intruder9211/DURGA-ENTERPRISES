@@ -1,0 +1,108 @@
+import type { ServiceItem } from "@/types";
+
+export const services: ServiceItem[] = [
+  {
+    slug: "calendar-printing-services",
+    name: "Calendar Printing Services",
+    categorySlug: "commercial-promotional",
+    categoryName: "Commercial & Promotional",
+    shortDesc: "Custom wall calendars, desk tent calendars, and corporate planners.",
+    description:
+      "We produce custom wall calendars, desk tent calendars, and multi-sheet corporate calendars with crisp colour registration and durable binding.",
+    applications: ["Corporate New Year gifting", "Schools & institutions", "Retail brand promotions"],
+    benefits: ["Clean wiro-binding or tin-mounting", "Accurate CMYK colour reproduction", "Bulk and medium run support"],
+    image: "/assets/services/calendar-printing.webp",
+    imageAlt: "Wall and desk calendar printing at Durga Printing Press",
+  },
+  {
+    slug: "printing-services",
+    name: "Printing Services",
+    categorySlug: "general-job-work",
+    categoryName: "General & Job-Work",
+    shortDesc: "Commercial offset printing and bulk job-work for business stationery.",
+    description:
+      "End-to-end commercial offset and job-work printing for letterheads, NCR bill books, challan pads, registers, and corporate stationery.",
+    applications: ["Office stationery", "Industrial forms & registers", "Retail & wholesale billing books"],
+    benefits: ["Consistent ink density across bulk runs", "Numbering, perforation & binding", "Reliable turnaround"],
+    image: "/assets/services/printing-services.webp",
+    imageAlt: "Commercial offset printing services",
+  },
+  {
+    slug: "label-stickers-printing-services",
+    name: "Label Stickers Printing Services",
+    categorySlug: "labels-packaging",
+    categoryName: "Labels & Packaging",
+    shortDesc: "Die-cut product labels, barcode stickers, and adhesive branding labels.",
+    description:
+      "Precision die-cut label and sticker printing for FMCG, pharmaceuticals, electronics, and logistics in sheet or roll formats.",
+    applications: ["Bottles, jars & retail packs", "Warehouse barcode & SKU labels", "Product branding seals"],
+    benefits: ["Strong adhesive backing", "Matte, gloss, or protective lamination", "Sharp text & barcode legibility"],
+    image: "/assets/services/label-stickers.webp",
+    imageAlt: "Printed adhesive label stickers",
+  },
+  {
+    slug: "packaging-box-printing-service",
+    name: "Packaging Box Printing Service",
+    categorySlug: "labels-packaging",
+    categoryName: "Labels & Packaging",
+    shortDesc: "Printed mono-cartons, corrugated boxes, and retail product packaging.",
+    description:
+      "Custom printed packaging boxes and mono-cartons engineered for retail shelves and safe transit, including die-cutting, creasing, and pasting.",
+    applications: ["Food & pizza boxes", "Retail mono-cartons", "Industrial corrugated cartons"],
+    benefits: ["Sharp crease lines & clean die-cuts", "Protective lamination options", "Consistent brand colour"],
+    image: "/assets/services/packaging-box.webp",
+    imageAlt: "Custom printed packaging boxes",
+  },
+  {
+    slug: "brochure-printing-service",
+    name: "Brochure Printing Service",
+    categorySlug: "commercial-promotional",
+    categoryName: "Commercial & Promotional",
+    shortDesc: "Bi-fold, tri-fold, and multi-page product catalogues and company profiles.",
+    description:
+      "Cleanly folded and bound company profiles, product catalogues, and marketing brochures with prepress layout checks and precision folding.",
+    applications: ["Trade show & sales kits", "Corporate profiles", "Product catalogues"],
+    benefits: ["Crisp creasing without cracking", "Saddle-stitch & perfect binding", "Proof-checked before press"],
+    image: "/assets/services/brochure-printing.webp",
+    imageAlt: "Printed brochures and catalogues",
+  },
+  {
+    slug: "paper-printing-service",
+    name: "Paper Printing Service",
+    categorySlug: "general-job-work",
+    categoryName: "General & Job-Work",
+    shortDesc: "Sheet-fed paper printing across maplitho, bond, and coated art papers.",
+    description:
+      "Versatile sheet-fed paper printing for manuals, inserts, certificates, and custom stationery across a wide range of paper weights.",
+    applications: ["User manuals & inserts", "Certificates & forms", "Custom business sheets"],
+    benefits: ["Single-colour to 4-colour CMYK", "Precision trimming & punching", "Consistent sheet alignment"],
+    image: "/assets/services/paper-printing.webp",
+    imageAlt: "Sheet-fed paper printing output",
+  },
+  {
+    slug: "digital-printing-service",
+    name: "Digital Printing Service",
+    categorySlug: "digital-quick-turnaround",
+    categoryName: "Digital & Quick-Turnaround",
+    shortDesc: "Fast-turnaround short-run digital printing for urgent jobs and proofs.",
+    description:
+      "On-demand digital printing when you need small quantities quickly without plate setup—ideal for urgent meetings, cards, and pre-press proofs.",
+    applications: ["Short-run flyers & cards", "Certificates & variable data", "Pre-press colour proofs"],
+    benefits: ["Same-day or next-day turnaround", "No minimum plate quantity", "Sharp high-resolution output"],
+    image: "/assets/services/digital-printing.webp",
+    imageAlt: "Digital printing press output",
+  },
+  {
+    slug: "pamphlet-printing-service",
+    name: "Pamphlet Printing Service",
+    categorySlug: "commercial-promotional",
+    categoryName: "Commercial & Promotional",
+    shortDesc: "High-volume, economical pamphlets, handbills, and promotional flyers.",
+    description:
+      "Bulk pamphlet and flyer printing with sharp text and vibrant colours at economical per-piece rates for local and regional campaigns.",
+    applications: ["Retail & showroom promotions", "Education & coaching flyers", "Event handbills"],
+    benefits: ["Economical bulk offset rates", "Fast turnaround for campaigns", "Clean guillotine trimming"],
+    image: "/assets/services/pamphlet-printing.webp",
+    imageAlt: "Printed pamphlets and flyers",
+  },
+];

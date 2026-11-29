@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --paper-ivory: #F4F0E7;
+  --charcoal-green: #343B35;
+  --muted-sage: #89917D;
+  --terracotta: #B77B5B;
+  --natural-stone: #D8D0C1;
+  --soft-white: #FFFFFF;
+  --deep-ink: #222522;
+  --muted-text: #77766F;
+  --border-sand: #E4DED2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--paper-ivory);
+    color: var(--deep-ink);
+  }
+
+  body {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    background-color: var(--paper-ivory);
+    color: var(--deep-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-manrope), system-ui, sans-serif;
+  }
+
+  .font-editorial {
+    font-family: var(--font-cormorant), Georgia, serif;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.torn-card {
+  position: relative;
+  border-radius: 12px;
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% 72%,
+    96% 79%, 99% 86%, 93% 93%, 95% 100%,
+    84% 96%, 76% 100%, 67% 97%, 58% 100%,
+    0% 100%
+  );
+  background-image: radial-gradient(
+    circle at 95% 95%,
+    rgba(92, 58, 33, 0.26) 0%,
+    rgba(138, 88, 48, 0.16) 24%,
+    transparent 54%
+  );
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), filter 240ms ease;
+}
+
+.torn-card:hover {
+  transform: scale(1.035) translateY(-4px);
+  filter: drop-shadow(0 18px 28px rgba(34, 37, 34, 0.22));
+  z-index: 10;
+}
