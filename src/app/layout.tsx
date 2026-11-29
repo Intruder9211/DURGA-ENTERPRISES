@@ -3,6 +3,7 @@ import { Manrope, Inter, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import { company } from "@/data/company";
 import { services } from "@/data/services";
+import { SITE_URL } from "@/data/site";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
@@ -33,6 +34,15 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "./" },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    siteName: company.name,
+    url: "./",
+    images: [{ url: "/assets/logo/logo-original.png", alt: company.name }],
+  },
   title: {
     default: `${company.name} | ${company.tagline}`,
     template: `%s | ${company.name}`,
@@ -49,6 +59,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: company.legalName,
+    url: SITE_URL,
     description: company.aboutSummary,
     foundingDate: String(company.established),
     taxID: company.gstNumber,

@@ -12,23 +12,44 @@ export function ContactForm() {
   const [service, setService] = useState(services[0].name);
   const [message, setMessage] = useState("");
   const [waLink, setWaLink] = useState<string | null>(null);
+  const [sent, setSent] = useState(false);
+
+  const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const digits = phone.replace(/\D/g, "");
+    if (!name.trim() || !message.trim()) {
+      setError("Please fill in your name and job details.");
+      return;
+    }
+    if (digits.length < 10 || digits.length > 13) {
+      setError("Please enter a valid phone number (10 digits, optionally with +91).");
+      return;
+    }
+    setError(null);
     const text = [
       `New Print Enquiry — ${company.name}`,
-      `Name: ${name}`,
-      `Phone: ${phone}`,
-      email ? `Email: ${email}` : null,
+      `Name: ${name.trim()}`,
+      `Phone: ${phone.trim()}`,
+      email.trim() ? `Email: ${email.trim()}` : null,
       `Service: ${service}`,
-      `Details: ${message}`,
+      `Details: ${message.trim()}`,
     ]
       .filter(Boolean)
       .join("\n");
 
     const url = `https://wa.me/${company.contact.whatsappNumber}?text=${encodeURIComponent(text)}`;
-    setWaLink(url);
-    window.open(url, "_blank", "noopener,noreferrer");
+    // Only show the fallback link if the popup was blocked, to avoid opening WhatsApp twice.
+    // ("noopener" would make window.open always return null, so detach opener manually.)
+    const win = window.open(url, "_blank");
+    if (win) win.opener = null;
+    setWaLink(win ? null : url);
+    setSent(true);
+    setName("");
+    setPhone("");
+    setEmail("");
+    setMessage("");
   };
 
   return (
@@ -50,6 +71,7 @@ export function ContactForm() {
             id="c-name"
             type="text"
             required
+            maxLength={80}
             placeholder="Your name"
             value={name}
             onChange={(e) => setName(e.target.value)}
@@ -64,6 +86,10 @@ export function ContactForm() {
             id="c-phone"
             type="tel"
             required
+            inputMode="tel"
+            pattern="[+]?[0-9\s\-]{10,16}"
+            title="10-digit mobile number, optionally with +91"
+            maxLength={16}
             placeholder="+91-..."
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
@@ -113,6 +139,8 @@ export function ContactForm() {
           id="c-msg"
           rows={4}
           required
+          minLength={5}
+          maxLength={1500}
           placeholder="Size, paper stock, quantity, or delivery deadline..."
           value={message}
           onChange={(e) => setMessage(e.target.value)}
@@ -128,13 +156,25 @@ export function ContactForm() {
         <span>Send via WhatsApp</span>
       </button>
 
-      {waLink && (
+      {error && (
+        <p role="alert" className="text-xs font-semibold text-[#B3261E]">
+          {error}
+        </p>
+      )}
+
+      {waLink ? (
         <p className="text-xs text-[#343B35]">
-          WhatsApp opened.{" "}
+          Your browser blocked the popup.{" "}
           <a href={waLink} target="_blank" rel="noopener noreferrer" className="underline font-semibold">
-            Click here if it didn&apos;t open.
+            Click here to open WhatsApp.
           </a>
         </p>
+      ) : (
+        sent && (
+          <p role="status" className="text-xs text-[#343B35]">
+            WhatsApp opened with your enquiry. Just press send there.
+          </p>
+        )
       )}
     </form>
   );
