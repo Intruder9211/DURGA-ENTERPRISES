@@ -55,7 +55,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-[#FFFFFF] border border-[#E4DED2] p-6 sm:p-8 rounded-2xl shadow-sm space-y-5"
+      className="bg-[#FFFFFF] border border-[#E4DED2] p-7 sm:p-10 rounded-2xl shadow-sm space-y-6"
     >
       <div className="border-b border-[#E4DED2] pb-4">
         <h2 className="font-heading text-2xl font-bold text-[#222522]">Send an Enquiry</h2>
@@ -75,7 +75,7 @@ export function ContactForm() {
             placeholder="Your name"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="w-full px-3.5 py-2.5 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
+            className="w-full px-4 py-3 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
           />
         </div>
         <div>
@@ -93,7 +93,7 @@ export function ContactForm() {
             placeholder="+91-..."
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            className="w-full px-3.5 py-2.5 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
+            className="w-full px-4 py-3 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
           />
         </div>
       </div>
@@ -109,7 +109,7 @@ export function ContactForm() {
             placeholder="you@company.com"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full px-3.5 py-2.5 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
+            className="w-full px-4 py-3 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
           />
         </div>
         <div>
@@ -120,7 +120,7 @@ export function ContactForm() {
             id="c-service"
             value={service}
             onChange={(e) => setService(e.target.value)}
-            className="w-full px-3.5 py-2.5 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
+            className="w-full px-4 py-3 bg-[#F4F0E7]/70 border border-[#E4DED2] rounded-xl text-sm focus:outline-none focus:border-[#B77B5B] transition-colors"
           >
             {services.map((s) => (
               <option key={s.slug} value={s.name}>
