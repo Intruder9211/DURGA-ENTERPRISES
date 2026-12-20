@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build",
+    "postbuild": "node scripts/fix-export-segments.mjs out",
     "start": "next start",
     "lint": "eslint"
   },

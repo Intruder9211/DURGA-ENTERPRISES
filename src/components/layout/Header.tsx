@@ -22,6 +22,26 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Close menus with Escape from anywhere (not only when the toggle has focus).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setMobileOpen(false);
+        setOpenMenu(null);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  // Close menus after navigation (e.g. browser back/forward).
+  const [lastPath, setLastPath] = useState(pathname);
+  if (pathname !== lastPath) {
+    setLastPath(pathname);
+    setMobileOpen(false);
+    setOpenMenu(null);
+  }
+
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
@@ -37,7 +57,7 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 shrink-0" aria-label={company.name}>
           <Image
-            src="/assets/logo/logo-transparent.png"
+            src="/assets/logo/logo-header.webp"
             alt={`${company.name} logo`}
             width={140}
             height={86}
@@ -88,7 +108,7 @@ export function Header() {
               <div className="absolute left-0 top-full w-[520px] bg-[#FFFFFF] border border-[#E4DED2] shadow-xl p-5 grid grid-cols-2 gap-3 z-50">
                 <div className="col-span-2 flex items-center justify-between border-b border-[#E4DED2] pb-2 mb-1">
                   <span className="text-xs font-bold uppercase tracking-wider text-[#B77B5B]">
-                    Printing Services
+                    Our Services
                   </span>
                   <Link
                     href="/services"

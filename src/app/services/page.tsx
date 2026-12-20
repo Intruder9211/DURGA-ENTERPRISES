@@ -10,7 +10,7 @@ import { ServicesExtraContent } from "@/components/services/ServicesExtraContent
 export const metadata: Metadata = {
   title: "Printing Services",
   description:
-    "Explore all 8 commercial and job-work printing services at Durga Printing Press, Greater Noida.",
+    `Explore all ${services.length} printing, box, corrugated carton and paper cup manufacturing services at Durga Printing Press, Greater Noida.`,
 };
 
 export default function ServicesPage() {
@@ -76,9 +76,9 @@ export default function ServicesPage() {
           {services.map((s) => (
             <div
               key={s.slug}
-              className="group bg-[#FFFFFF] border border-[#E4DED2] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row gap-5 hover:border-[#343B35] hover:-translate-y-1 hover:shadow-xl transition-all duration-300"
+              className="group bg-[#FFFFFF] border border-[#E4DED2] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row md:flex-col lg:flex-row gap-5 hover:border-[#343B35] hover:-translate-y-1 hover:shadow-xl transition-all duration-300"
             >
-              <div className="relative w-full sm:w-48 h-48 sm:h-auto rounded-xl overflow-hidden bg-[#F4F0E7] shrink-0">
+              <div className="relative w-full sm:w-48 h-48 sm:h-auto md:w-full md:h-48 lg:w-48 lg:h-auto rounded-xl overflow-hidden bg-[#F4F0E7] shrink-0">
                 <Image
                   src={s.image}
                   alt={s.imageAlt}
@@ -86,7 +86,7 @@ export default function ServicesPage() {
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <div className="flex flex-col justify-between flex-1 space-y-4 py-1">
+              <div className="flex flex-col justify-between flex-1 min-w-0 space-y-4 py-1">
                 <div>
                   <div className="flex items-center gap-2 text-[#B77B5B] mb-1.5">
                     <Printer className="w-4 h-4" />

@@ -64,7 +64,7 @@ export default function HomePage() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[4/3]">
               <Image
-                src="/assets/client/hero-torn-press.png"
+                src="/assets/client/hero-torn-press.webp"
                 alt="Commercial offset printing press at Durga Printing Press"
                 fill
                 priority
@@ -259,12 +259,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 06. WHY DURGA ENTERPRISES */}
+      {/* 06. WHY DURGA PRINTING PRESS */}
       <section className="bg-gradient-to-r from-[#343B35] via-[#3d453e] to-[#222522] text-[#F4F0E7] py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-5">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B77B5B]">
-              WHY DURGA ENTERPRISES
+              WHY DURGA PRINTING PRESS
             </p>
             <h2 className="font-heading text-3xl font-bold text-[#FFFFFF] mt-2">
               Dependable Commercial &amp; Job-Work Printing

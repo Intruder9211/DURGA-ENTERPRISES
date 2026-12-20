@@ -105,4 +105,43 @@ export const services: ServiceItem[] = [
     image: "/assets/services/pamphlet-printing.webp",
     imageAlt: "Printed pamphlets and flyers",
   },
+  {
+    slug: "box-manufacturing",
+    name: "Box Manufacturing",
+    categorySlug: "box-cup-manufacturing",
+    categoryName: "Box & Cup Manufacturing",
+    shortDesc: "Custom duplex and kraft boxes made to your size, from design to finished carton.",
+    description:
+      "We manufacture custom boxes in-house: duplex board, kraft and laminated cartons cut, creased and pasted to your exact dimensions, plain or printed with your brand.",
+    applications: ["Sweet, bakery & food boxes", "Retail & gift packaging", "Pharma, cosmetic & electronics cartons"],
+    benefits: ["Any size or shape with custom die-cuts", "Plain or fully printed with your branding", "Small and bulk order quantities"],
+    image: "/assets/services/packaging-box.webp",
+    imageAlt: "Custom manufactured boxes at Durga Printing Press",
+  },
+  {
+    slug: "corrugated-box-manufacturing",
+    name: "Corrugated Box Manufacturing",
+    categorySlug: "box-cup-manufacturing",
+    categoryName: "Box & Cup Manufacturing",
+    shortDesc: "Strong 3-ply, 5-ply and 7-ply corrugated boxes for shipping, storage and e-commerce.",
+    description:
+      "Heavy-duty corrugated boxes manufactured in 3-ply, 5-ply and 7-ply grades for safe transit and storage, available plain or with printed branding and handling marks.",
+    applications: ["Shipping & export cartons", "E-commerce & courier boxes", "Industrial & warehouse storage"],
+    benefits: ["3, 5 and 7-ply strength options", "Sized to your product to cut damage", "Printed logos & handling instructions"],
+    image: "/assets/services/pizza-box.webp",
+    imageAlt: "Corrugated boxes manufactured at Durga Printing Press",
+  },
+  {
+    slug: "paper-cup-manufacturing",
+    name: "Paper Cup Manufacturing",
+    categorySlug: "box-cup-manufacturing",
+    categoryName: "Box & Cup Manufacturing",
+    shortDesc: "Disposable paper cups for tea, coffee and cold drinks, plain or printed with your logo.",
+    description:
+      "Food-grade disposable paper cups manufactured in popular sizes for tea, coffee, water and cold drinks, available plain or custom printed with your brand for promotions.",
+    applications: ["Tea stalls, cafés & restaurants", "Offices & corporate pantries", "Events, weddings & promotions"],
+    benefits: ["Food-grade, leak-resistant coated paper", "Multiple sizes for hot and cold drinks", "Custom logo printing for branding"],
+    image: "/assets/services/paper-cup.webp",
+    imageAlt: "Disposable paper cups manufactured at Durga Printing Press",
+  },
 ];

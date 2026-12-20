@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     default: `${company.name} | ${company.tagline}`,
     template: `%s | ${company.name}`,
   },
-  description: `${company.aboutSummary} Commercial offset, digital printing, calendars, brochures, packaging boxes, and label stickers.`,
+  description: `${company.aboutSummary} Commercial offset, digital printing, calendars, brochures, label stickers, plus box, corrugated box and paper cup manufacturing.`,
 };
 
 export default function RootLayout({
@@ -60,6 +60,7 @@ export default function RootLayout({
     "@type": "LocalBusiness",
     name: company.legalName,
     url: SITE_URL,
+    hasMap: company.location.mapsUrl,
     description: company.aboutSummary,
     foundingDate: String(company.established),
     taxID: company.gstNumber,
@@ -67,7 +68,9 @@ export default function RootLayout({
     email: company.contact.email,
     address: {
       "@type": "PostalAddress",
+      streetAddress: company.location.streetAddress,
       addressLocality: company.location.city,
+      postalCode: company.location.postalCode,
       addressRegion: company.location.state,
       addressCountry: company.location.country,
     },
@@ -80,9 +83,15 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${manrope.variable} ${inter.variable} ${cormorant.variable}`}
     >
-      <body className="min-h-screen flex flex-col antialiased bg-[#F4F0E7] text-[#222522]">
+      {/* suppressHydrationWarning: browser extensions (e.g. ColorZilla's cz-shortcut-listen)
+          add attributes to <body> before React loads. Only affects this element's own attributes. */}
+      <body
+        suppressHydrationWarning
+        className="min-h-screen flex flex-col antialiased bg-[#F4F0E7] text-[#222522]"
+      >
         <ScrollProgress />
         <script
           type="application/ld+json"

@@ -15,7 +15,7 @@ export function Footer() {
         {/* Brand */}
         <div className="space-y-4">
           <Image
-            src="/assets/logo/logo-light.png"
+            src="/assets/logo/logo-footer.webp"
             alt={`${company.name} logo`}
             width={220}
             height={135}
@@ -80,7 +80,14 @@ export function Footer() {
           <ul className="space-y-3 text-sm text-[#F4F0E7]/80">
             <li className="flex items-start gap-2.5">
               <MapPin className="w-4 h-4 text-[#B77B5B] shrink-0 mt-0.5" />
-              <span>{company.location.fullAddress}</span>
+              <a
+                href={company.location.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#FFFFFF]"
+              >
+                {company.location.fullAddress}
+              </a>
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-[#B77B5B] shrink-0" />

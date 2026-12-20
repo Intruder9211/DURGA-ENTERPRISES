@@ -53,7 +53,7 @@ export default async function CategoryDetailPage({
               <span className="text-[#FFFFFF] font-semibold">{cat.name}</span>
             </nav>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B77B5B]">
-              PRINTING CATEGORY
+              SERVICE CATEGORY
             </p>
             <h1 className="font-heading text-3xl sm:text-5xl font-extrabold text-[#FFFFFF] leading-tight">
               {cat.name}

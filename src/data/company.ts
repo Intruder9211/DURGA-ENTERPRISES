@@ -2,7 +2,7 @@ import type { CompanyInfo } from "@/types";
 
 export const company: CompanyInfo = {
   name: "Durga Printing Press",
-  legalName: "Durga Enterprises — Durga Printing Press",
+  legalName: "Durga Printing Press",
   tagline: "Quality Printing. On Time.",
   established: 2015,
   gstNumber: "09AAPFD2115E1ZO",
@@ -21,7 +21,11 @@ export const company: CompanyInfo = {
     district: "Gautam Buddha Nagar",
     state: "Uttar Pradesh",
     country: "India",
-    fullAddress: "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, India",
+    streetAddress: "G10, Site C, Block G, UPSIDC Site C, Surajpur",
+    postalCode: "201306",
+    fullAddress: "G10, Site C, Block G, UPSIDC Site C, Surajpur, Greater Noida, Uttar Pradesh 201306",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Durga+Printing+Press,+G10,+Site+C,+Block+G,+UPSIDC+Site+C,+Surajpur,+Greater+Noida,+Uttar+Pradesh+201306",
+    mapsEmbedUrl: "https://www.google.com/maps?q=Durga+Printing+Press,+G10,+Site+C,+Block+G,+UPSIDC+Site+C,+Surajpur,+Greater+Noida,+Uttar+Pradesh+201306&output=embed",
   },
   contact: {
     phone: "+91-9876543210",

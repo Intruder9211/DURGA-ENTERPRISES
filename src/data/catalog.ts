@@ -32,6 +32,12 @@ export const categories: CategoryItem[] = [
     description: "On-demand short-run digital printing for urgent business requirements.",
     image: "/assets/services/digital-printing.webp",
   },
+  {
+    slug: "box-cup-manufacturing",
+    name: "Box & Cup Manufacturing",
+    description: "Custom boxes, corrugated shipping cartons, and disposable paper cups made to order.",
+    image: "/assets/services/packaging-box.webp",
+  },
 ];
 
 export const products: ProductItem[] = [
@@ -115,7 +121,7 @@ export const industries: IndustryItem[] = [
     name: "Manufacturing & Industrial",
     description: "Job-work forms, packaging cartons, barcode stickers, and product manuals.",
     needs: ["Corrugated & mono-carton boxes", "Barcode & SKU label stickers", "NCR bill books & challans"],
-    relatedServices: ["packaging-box-printing-service", "label-stickers-printing-services", "printing-services"],
+    relatedServices: ["corrugated-box-manufacturing", "box-manufacturing", "packaging-box-printing-service", "label-stickers-printing-services", "printing-services"],
     image: "/assets/client/offset-press.webp",
   },
   {
@@ -123,7 +129,7 @@ export const industries: IndustryItem[] = [
     name: "Retail & FMCG",
     description: "Product labels, promotional pamphlets, and retail shelf packaging.",
     needs: ["Die-cut product labels", "Promotional pamphlets", "Retail packaging boxes"],
-    relatedServices: ["label-stickers-printing-services", "pamphlet-printing-service", "packaging-box-printing-service"],
+    relatedServices: ["label-stickers-printing-services", "pamphlet-printing-service", "packaging-box-printing-service", "box-manufacturing", "paper-cup-manufacturing"],
     image: "/assets/services/pizza-box.webp",
   },
   {
@@ -218,7 +224,7 @@ export const faqs: FaqItem[] = [
   {
     question: "Where is Durga Printing Press located?",
     answer:
-      "We are located in Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, serving clients across Greater Noida and NCR.",
+      "We are located at G10, Site C, Block G, UPSIDC Site C, Surajpur, Greater Noida, Uttar Pradesh 201306, serving clients across Greater Noida and NCR.",
   },
   {
     question: "Are you GST registered?",

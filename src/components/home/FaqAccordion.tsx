@@ -29,7 +29,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               className="w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left font-heading text-base sm:text-lg font-bold cursor-pointer"
             >
               <span className="flex items-center gap-3">
-                <span className="font-mono text-xs text-[#B77B5B]">0{idx + 1}</span>
+                <span className="font-mono text-xs text-[#B77B5B]">{String(idx + 1).padStart(2, "0")}</span>
                 <span>{item.question}</span>
               </span>
               <ChevronDown

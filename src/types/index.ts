@@ -13,7 +13,11 @@ export interface CompanyInfo {
     district: string;
     state: string;
     country: string;
+    streetAddress: string;
+    postalCode: string;
     fullAddress: string;
+    mapsUrl: string;
+    mapsEmbedUrl: string;
   };
   contact: {
     phone: string;
