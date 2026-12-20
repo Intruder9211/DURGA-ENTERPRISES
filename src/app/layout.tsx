@@ -64,7 +64,7 @@ export default function RootLayout({
     description: company.aboutSummary,
     foundingDate: String(company.established),
     taxID: company.gstNumber,
-    telephone: company.contact.phone,
+    telephone: company.contact.phones.map((p) => p.href.replace("tel:", "")),
     email: company.contact.email,
     address: {
       "@type": "PostalAddress",

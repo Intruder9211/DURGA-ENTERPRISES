@@ -55,12 +55,19 @@ export default function ContactPage() {
                 <MapPin className="w-5 h-5 text-[#B77B5B] shrink-0 mt-0.5" />
                 <span>{company.location.fullAddress}</span>
               </p>
-              <p className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-[#B77B5B] shrink-0" />
-                <a href={company.contact.phoneHref} className="font-semibold text-[#FFFFFF] hover:text-[#B77B5B]">
-                  {company.contact.phone}
-                </a>
-              </p>
+              <div className="flex items-start gap-3">
+                <Phone className="w-5 h-5 text-[#B77B5B] shrink-0 mt-0.5" />
+                <ul className="space-y-1.5" aria-label="Phone numbers">
+                  {company.contact.phones.map((p) => (
+                    <li key={p.href}>
+                      <span className="sr-only">Mobile: </span>
+                      <a href={p.href} className="font-semibold text-[#FFFFFF] hover:text-[#B77B5B]">
+                        {p.display}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
               <p className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-[#B77B5B] shrink-0" />
                 <a href={`mailto:${company.contact.email}`} className="hover:text-[#FFFFFF]">

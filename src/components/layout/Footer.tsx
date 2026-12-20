@@ -89,11 +89,15 @@ export function Footer() {
                 {company.location.fullAddress}
               </a>
             </li>
-            <li className="flex items-center gap-2.5">
-              <Phone className="w-4 h-4 text-[#B77B5B] shrink-0" />
-              <a href={company.contact.phoneHref} className="hover:text-[#FFFFFF]">
-                {company.contact.phone}
-              </a>
+            <li className="flex items-start gap-2.5">
+              <Phone className="w-4 h-4 text-[#B77B5B] shrink-0 mt-0.5" />
+              <span className="flex flex-col gap-1">
+                {company.contact.phones.map((p) => (
+                  <a key={p.href} href={p.href} className="hover:text-[#FFFFFF]">
+                    {p.display}
+                  </a>
+                ))}
+              </span>
             </li>
             <li className="flex items-center gap-2.5">
               <Mail className="w-4 h-4 text-[#B77B5B] shrink-0" />

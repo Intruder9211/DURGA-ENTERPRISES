@@ -28,9 +28,16 @@ export const company: CompanyInfo = {
     mapsEmbedUrl: "https://www.google.com/maps?q=Durga+Printing+Press,+G10,+Site+C,+Block+G,+UPSIDC+Site+C,+Surajpur,+Greater+Noida,+Uttar+Pradesh+201306&output=embed",
   },
   contact: {
-    phone: "+91-9876543210",
-    phoneHref: "tel:+919876543210",
-    whatsappNumber: "919876543210",
+    // Primary number: used for header, call buttons and WhatsApp.
+    phone: "+91 99992 15866",
+    phoneHref: "tel:+919999215866",
+    whatsappNumber: "919999215866",
+    // All numbers, listed on the Contact page and footer.
+    phones: [
+      { display: "+91 99992 15866", href: "tel:+919999215866" },
+      { display: "+91 98212 32396", href: "tel:+919821232396" },
+      { display: "+91 97110 50192", href: "tel:+919711050192" },
+    ],
     email: "info@durgaprintingpress.in",
     indiamartUrl: "https://www.indiamart.com/durgaprinting-press/aboutus.html",
     responsePromise: "We respond to all print enquiries within 2 business hours.",

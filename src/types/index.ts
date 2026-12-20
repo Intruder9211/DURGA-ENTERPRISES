@@ -23,6 +23,7 @@ export interface CompanyInfo {
     phone: string;
     phoneHref: string;
     whatsappNumber: string;
+    phones: { display: string; href: string }[];
     email: string;
     indiamartUrl: string;
     responsePromise: string;
